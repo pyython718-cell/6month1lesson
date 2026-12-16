@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework',
     'apps.testapp',
 ]
 
@@ -130,3 +131,4 @@ MAILERS = {
 
 
 AUTH_USER_MODEL = 'testapp.CustomUser'
+
